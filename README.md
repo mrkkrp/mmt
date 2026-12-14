@@ -28,12 +28,10 @@ Don't forget to include it in your list of dependencies if you are writing
 an Emacs Lisp package:
 
 ```emacs-lisp
-;; Package-Requires: ((emacs "24.5") (mmt "0.1.1"))
+;; Package-Requires: ((emacs "26.1") (mmt "0.1.1"))
 ```
 
 ## API
-
-`cl-gensym` is provided by `cl-lib`, which ships with Emacs.
 
 ```
 mmt-make-gensym-list length &optional x
@@ -41,7 +39,7 @@ mmt-make-gensym-list length &optional x
 
 Return a list of `length` gensyms.
 
-Each element of the list is generated as if with a call to `cl-gensym`
+Each element of the list is generated as if with a call to `gensym`
 using the second argument `x` (defaulting to `"G"`).
 
 ----
@@ -65,7 +63,7 @@ Bare symbols appearing in `names` are equivalent to:
 ```
 
 The `string-or-symbol` is used (converted to a string if necessary) as the
-argument to `cl-gensym` when constructing the unique symbol the named
+argument to `gensym` when constructing the unique symbol the named
 variable will be bound to.
 
 ----
